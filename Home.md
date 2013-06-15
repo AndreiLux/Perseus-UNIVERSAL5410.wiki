@@ -8,7 +8,7 @@
 
 ### Issues and solutions:
 
-Please refer to the issue-tracker : https://github.com/AndreiLux/Perseus-UNIVERSAL5410/issues
+* [Please refer to the issue-tracker](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/issues)
 
 ### Donation
 
