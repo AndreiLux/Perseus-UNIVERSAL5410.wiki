@@ -1,0 +1,66 @@
+
+# Features / changelist:
+
+### Perseus alpha2.1 (14/06):
+
+* Screen calibration for the master profile: [Detailed Calibration Report](https://www.dropbox.com/s/tre9hy1ytk5is11/i9500-CalibrationSummaryDetailed.pdf). Credits go to Slimer777 for the good work.
+* I removed all non-essential screen controls from STweaks. Frankly, nobody seems to care or use them.
+* Reverted a change that caused random reboots for some people.
+
+### Perseus alpha2 (10/06):
+* CPUIdle patches to the menu governor to allow for higher residency times in deep C states.
+* Enabled multi-core aware scheduling.
+* Added ROW io scheduler and made as the default setting.
+* Read-ahead for internal and SD increased to 256kB respectively 1024kB.
+* mDNIe colour and effect controls:
+    * The controls work now on two levels: First we have a master sequence that overrides any and all of Samsung's settings; currently this version is released with an eye-balled calibration based to my calibrated S3. However in the next minor version it will be updated with proper professional screen calibration.
+
+        The master sequence works as as the calibrated base; for people not wanting to bother further with any more controls, you simply enable this and you're done.
+
+        Second part is the register hook, it catches effect values and modifies them by applying delta values available as controls in STweaks and in /sys/class/misc/mdnie/hook_control/. 
+
+        Leaving both these options will give you Samsung's default values.
+
+        The register hook, while used on Samsung's profiles, is not capable to alter effects which are not integrated in that screen profile's value sequence, the "Movie" profile for example lacks some effects present in the "Dynamic" profile. The same is valid when having different scenarios, the "Camera" scenario will use different effects in its base than the "UI" scenario. To fully explore all possible effects, use the Master profile as it integrates all effect values known.
+    * Digital edge enhancement - An [edge enhancement effect](http://en.wikipedia.org/wiki/Edge_enhancement). What we previously called "sharpening". Divided in controls for radius, amount and threshold. Read the Wikipedia page for more information. More advanced controls found in the sysfs under the de_ prefix.
+    * Chroma saturation control.
+    * The SCR controls are colour channel filters working on the Red, Green, Blue, Yellow, Cyan, Magenta, White, and Black channels.
+        Imagine the controls as manipulating the corners of the [RGB cube](http://en.wikipedia.org/wiki/RGB_color_model#Geometric_representation):
+
+        ![RGB cube](http://i.imgur.com/G1W6fON.png?1)
+
+        By controlling the RGB coordinates of each corner/channel we can mould the cube into a different shape. At the same time the cube is projected onto a hexagon; the perimeter of the hexagon represents the colour hue, the radius of the hexagon from the middle represents chroma. We can use the chroma saturation controls to "push in" each corner of the cube, while moulding the corner's directions with the RGB controls. The RGB coordinates can be transformed into the [HSL space](http://en.wikipedia.org/wiki/HSL_and_HSV) space if needed, however I didn't include this function yet as I don't feel the need for it.
+
+        STweaks has controls for the RGBYCMW channels, the K (Black) channel I left out because it makes no sense in altering it, but can be found in the sysfs folder.
+    * Additionally to the controls exposed to STweaks, there are several other effects and modifiers exposed in the sysfs interfaces. This also includes the gamma curve controls for levels 0-255 in steps of 16.
+    * mDNIe digital brightness reduction:
+
+        You can now lower the brightness to basically nothing via this: it uses the mDNIe engine to digitally remove luminance from the RGB channel values, as opposed to reducing brightness via a proper backlight/display driver. The side effect of this is that you lose colour resolution somewhat, but is a practical and working method to reduce the too bright minimum values of our displays.
+
+        You have three configurables:
+        * A reduction rate which you want to apply, this is the intensity of the darkening you want to achieve.
+        * The take-over point; the backlight driver gets fed brightness values from 0-255 (In reality values below 20 have no effect). The take-over point is the point where the digital brightness reduction starts, on a reverse scale. The reduction is applied linearly from 0, (Full reduction taking place), to the take-over point (Zero reduction). The stock slider doesn't go below 20 in the interface, so practically the full reduction rate is never applied unless you use a third-party brightness controller app, just to keep that in mind, but in practice it doesn't matter.
+        * Auto-brightness input-delta: This is needed because the stock framework is retarded in the values it forwards to the kernel, you can adjust this to avoid having brightness reduction when you don't want it on auto-brightness. 
+
+            Somebody needs to edit config_autoBrightnessLevels, config_autoBrightnessLcdBacklightValues in framework-res.apk\res\values\arrays.xml to fix this.
+
+            Optionally, if you use a third-party app like [Custom Auto Brightness](https://play.google.com/store/apps/details?id=com.nnevod.loggraph&hl=en) which allows backlight values of down to 0, you can avoid this problem.
+        The register hook needs to be enabled to be able to use this function.
+
+### Perseus alpha1 (09/06):
+* This is a clean kernel glued together upon Samsung's last public branch of android-exynos-3.4 with sources provided by the OSRC releases. The OSRC release has been stripped clean of all non-i9500 related code and sourced, as much as possible through the original patches.
+* exFat working.
+* WFI residency down to 5 from 1000µS.
+* Wifi drivers modified to allow only unicast and mDNS traffic through, this should fix battery draining on dirty networks.
+* Variety of hotfix patches from upstream updated to their final forms.
+* NFS (in-kernel), CIFS, NTFS (as modules) supported.
+* Auto-rooting kernel.
+* Undervolting support.
+
+    * Supports legacy applications via UV_mV_table interfaces such as SetCPU. Remember that frequencies lesser or equal 600MHz are on the A7 cores and are represented as half of their real speeds.
+    * STweaks support and UV_uV_table interface: Displayed with their real frequencies and proper fine-grained voltage control support. The power-management IC on the i9500 supports voltage buck regulators in steps of 6250µV (6.25mV).
+    * A special characteristic to keep in mind on this chip: Voltage is also temperature controlled, in a "cold" state the displayed voltages are applied. In warmer circumstances, 75mV is added to the values.
+
+    The colder a silicon IC is, the better are its electrical characteristics and it requires less voltage. This mechanism takes advantage of this physical trait to apply less voltages in cold states.
+* Overclocking support up to 2000MHz on the A15 cores.
+* Samsung cheats during benchmarks by enabling a thermal boost mode which raises the throttling temps by 10°C (90° -> 100°C). I disabled the permissions to this. Practical effects is things like Antutu will give lower scores. This is more realistic of actual performance and I will leave it as such. Benchmark freaks can enable the boost mode manually: `/sys/class/thermal/thermal_zone0/boost_mode`
