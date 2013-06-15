@@ -8,4 +8,4 @@
 
 ### Donation
 
-I use donation exclusively for financing the devices for developing. Right now, it's enough to get a new device per year. If you want to support the work in the future, consider a token : [![Donate](https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=X477N5NEHTRC2&lc=LU&item_name=AndreiLux%20Perseus%20kernel%20development&item_number=github&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donate_LG%2egif%3aNonHosted)
+I use donations exclusively for financing the devices for developing. Right now, it's enough to get a new device per year. If you want to support the work in the future, consider a token : [![Donate](https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=X477N5NEHTRC2&lc=LU&item_name=AndreiLux%20Perseus%20kernel%20development&item_number=github&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donate_LG%2egif%3aNonHosted)
