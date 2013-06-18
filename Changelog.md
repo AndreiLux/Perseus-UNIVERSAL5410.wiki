@@ -1,5 +1,10 @@
-
 # Features / changelist:
+
+### Perseus alpha3 (18/06):
+
+* Sound control (first iteration)
+    * Includes volume controls for headphone, earpiece and speaker. I also have exposed the dock volumes but can't test that one since I don't have a dock.
+    * System interface is the same as my controls on the S3/N2 kernels: `/sys/class/misc/wolfson_control/`
 
 ### Perseus alpha2.1 (14/06):
 
