@@ -1,5 +1,11 @@
 # Features / changelist:
 
+### Perseus alpha3.1 (19/06):
+
+* Sound control (part two):
+    * Fixed volume on notifications while on headphones. The headphones volume controls now affect only media playback, and keep the default system values for anything else (Notifications, calls, VOIP).
+    * Hardware equalizer support. This is a 5-band on-chip digital equalizer. Controls are exposed in STweaks. Band frequency control will be implemented in the next iteration.
+
 ### Perseus alpha3 (18/06):
 
 * Sound control (first iteration)
