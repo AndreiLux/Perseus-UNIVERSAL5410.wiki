@@ -6,6 +6,8 @@
 
 .zip for Recovery: [Download](https://www.dropbox.com/s/4fuhtjbkbo3k4gp/Perseus-alpha3.1-i9500-CWM.zip)
 
+[Older kernel versions in case of regressions to be found here.](https://www.dropbox.com/sh/l9iwbpelw3fz1d6/lwwcWk8UHO)
+
 ### Issues and solutions:
 
 * [Please refer to the issue-tracker](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/issues)
