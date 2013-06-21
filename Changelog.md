@@ -1,5 +1,10 @@
 # Features / changelist:
 
+### Perseus alpha3.2 (21/06):
+    * Fixed deep sleep problem.
+    * Introduced power management for equalizer and DRC.
+    * Added dynamic range compression. For now configurables are only available via sysfs.
+
 ### Perseus alpha3.1 (19/06):
 
 * Sound control (part two):
