@@ -8,7 +8,12 @@
 
         [![Speaker tuning](http://i.imgur.com/YosFYaQl.png)](http://i.imgur.com/YosFYaQ.png)
 
-      I'm happy with the settings but will consider inputs from other people.
+      I'm happy with the settings but will consider inputs from other people. The tuned speaker frequency bands are:
+         * Band 1: 160Hz cutoff
+         * Band 2: 740Hz center, 1900Hz bandwidth
+         * Band 3: 2800Hz center, 2200Hz bandwidth
+         * Band 4: 5300Hz center, 4000Hz bandwidth
+         * Band 5: 4000Hz cutoff
     * Equalizer frequency controls under `/sys/class/misc/wolfson_control/eq_hp_freqs` and 
 `/sys/class/misc/wolfson_control/eq_sp_freqs`. This is for advanced users who want to configure the bands via WISCE.
 
