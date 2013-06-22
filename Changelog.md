@@ -1,5 +1,17 @@
 # Features / changelist:
 
+### Perseus alpha3.3 (22/06):
+
+* Sound control (part four):
+    * Speaker equalizer and tuning. I did not expose the speaker equalizer settings via STweaks, but as always, they can be found under `/sys/class/misc/wolfson_control/`.
+    * Speaker tuning: I configured this within my limits and within what the speaker is physically capable of, the frequency reponse has been altered as follows if you enable speaker tuning:
+
+        [![Speaker tuning](http://i.imgur.com/YosFYaQl.png)](http://i.imgur.com/YosFYaQ.png)
+
+      I'm happy with the settings but will consider inputs from other people.
+    * Equalizer frequency controls under `/sys/class/misc/wolfson_control/eq_hp_freqs` and 
+`/sys/class/misc/wolfson_control/eq_sp_freqs`. This is for advanced users who want to configure the bands via WISCE.
+
 ### Perseus alpha3.2 (21/06):
 
 * Sound control (part three):
