@@ -18,7 +18,7 @@
     * Added headphone mono mode.
     * Added speaker privacy mode. This avoids simultaneous output of audio through headphones and main speaker; the speaker forcefully remains disabled/idle (Includes alarms!) whenever there are headphones attached.
 
-    This should be the last version completely concentrating on bringing up the audio controls; instead of just [talking and tweeting](https://twitter.com/supercurio/status/341920954844336129) about it; the kernel now includes and makes available the vast majority of the practical audio enhancing features exposable on the WM5102.
+    This should be the last version completely concentrating on bringing up the audio controls. Instead of just [talking and tweeting](https://twitter.com/supercurio/status/341920954844336129) about it; the kernel now includes and makes available the vast majority of the practical audio enhancing features exposable on the WM5102.
 
     Among things that are left to be done, is to revisit dynamic range compression for audio recording and eventual saturation prevention for speaker and headphones (HP part already possible via sysfs), both which will take more time for calibrating.
 
