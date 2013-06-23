@@ -1,5 +1,22 @@
 # Features / changelist:
 
+### Perseus alpha3.4:
+
+* Sound control (part five):
+    * New tuning for the speaker:
+
+        [![Speaker tuning](http://i.imgur.com/pP1WnzXl.png)](http://i.imgur.com/pP1WnzX.png)
+
+      New frequencies are:
+         * Band 1: 160Hz cutoff, +12dB gain
+         * Band 2: 500Hz center, 1050Hz bandwidth, -9dB gain
+         * Band 3: 2800Hz center, 2200Hz bandwidth, 4dB gain
+         * Band 4: 7600Hz center, 4500Hz bandwidth, -10dB gain
+         * Band 5: 20000Hz cutoff, 0 dB gain
+
+      Speaker tuning now applies a -3.5dB offset on the digital volume of the DAC as to compensate equalizer added volume and have generally equal volume to the default settings.
+
+
 ### Perseus alpha3.3 (22/06):
 
 * Sound control (part four):
