@@ -28,7 +28,7 @@
     * Speaker equalizer and tuning. I did not expose the speaker equalizer settings via STweaks, but as always, they can be found under `/sys/class/misc/wolfson_control/`.
     * Speaker tuning: I configured this within my limits and within what the speaker is physically capable of, the frequency reponse has been altered as follows if you enable speaker tuning:
 
-        [![Speaker tuning](http://i.imgur.com/YosFYaQl.png)](http://i.imgur.com/YosFYaQ.png)
+        [Speaker tuning](http://i.imgur.com/YosFYaQ.png)
 
       I'm happy with the settings but will consider inputs from other people. The tuned speaker frequency bands are:
          * Band 1: 160Hz cutoff
