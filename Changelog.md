@@ -10,6 +10,7 @@
 * Disabled GPU CPU QoS requests (CPU min locked at 600MHz virtual on => 480MHz GPU).
 * Updated ISP kernel drivers. Camera libraries should be updated to => MF3 versions. [Here's](https://www.dropbox.com/s/jhgy99r7y43m80a/camera-ISP-fw.MEAminusFix.zip) a CWM for the reverse-fix.
 * Added ZSwap to the kernel with a VNSwap device, uses Snappy compression instead of LZO. Configurable via STweaks.
+* Added improved Android-style lowmemorykiller logic.
 * Various miscellaneous changes from updated sources can be viewed [here](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/commits/android-exynos-3.4-SEC).
 
 
