@@ -1,5 +1,18 @@
 # Features / changelist:
 
+### Perseus alpha4 (04/07):
+
+* GPU overclocking and voltage control.
+    * Controls to be found in STweaks or alternatively via `/sys/devices/platform/pvrsrvkm.0/`.
+      There is no minimum frequency because userspace drivers are dynamically changing the min frequency depending on scenario. 267MHz is minimum for 2D work for better efficiency and race-to-idle as the whole GPU gets power gated during runtime. The 267MHz step is also special as it has its own separate fixed voltage (900mV), during 2D work, if the GPU never switches DVFS state, it will never change this voltage and undervolting will have no effect.
+
+      Before anybody asks why 480MHz is the default max clock, I've already discussed and explained it [here](http://forum.beyond3d.com/showthread.php?p=1760026#post1760026).
+* Disabled GPU CPU QoS requests (CPU min locked at 600MHz virtual on => 480MHz GPU).
+* Updated ISP kernel drivers. Camera libraries should be updated to => MF3 versions. [Here's](https://www.dropbox.com/s/jhgy99r7y43m80a/camera-ISP-fw.MEAminusFix.zip) a CWM for the reverse-fix.
+* Added ZSwap to the kernel with a VNSwap device, uses Snappy compression instead of LZO. Configurable via STweaks.
+* Various miscellaneous changes from updated sources can be viewed [here](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/commits/android-exynos-3.4-SEC).
+
+
 ### Perseus alpha3.4 (24/06):
 
 * Sound control (part five):
