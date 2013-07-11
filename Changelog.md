@@ -1,6 +1,6 @@
 # Features / changelist:
 
-### Perseus alpha4 (11/07):
+### Perseus alpha5 (11/07):
 
 * A7 core overclocking up to 1500MHz. Configurable only via STweaks or `/sys/devices/system/cpu/cpufreq/iks-cpufreq/CA7_max_freq`.
 * Adjusted touch booster and other QoS locks to lower frequencies.
