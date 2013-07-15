@@ -8,6 +8,7 @@
         * Comes pre-configured with a "breathing" effect.
     * Brightness controls for low-light and bright environments.
     * Ability to change the stock ROM notification colour without additional apps from userspace.
+
     The new controls also expose the hardware capabilities of the new Texas Instruments LED controller; [the implementation](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/commit/c83b751b69833c1afc5bc8d470b62df58f28bfa9) is interesting in its own way.
 
     Note: The fading behaves weirdly when having a blink delay of 3500 > X < 4500, I didn't figure out why. 
