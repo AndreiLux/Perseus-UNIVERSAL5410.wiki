@@ -6,7 +6,7 @@
     * Enable fading in/out. Includes ramp timings, detention time, and blink delay.
         * Any combination of the above are possible. A blink delay of zero will cause a constantly lighting LED.
         * Comes pre-configured with a "breathing" effect.
-    * Brightness controls low low-light and bright environments.
+    * Brightness controls for low-light and bright environments.
     * Ability to change the stock ROM notification colour without additional apps from userspace.
     The new controls also expose the hardware capabilities of the new Texas Instruments LED controller; [the implementation](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/commit/c83b751b69833c1afc5bc8d470b62df58f28bfa9) is interesting in its own way.
 
