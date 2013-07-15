@@ -1,5 +1,18 @@
 # Features / changelist:
 
+### Perseus alpha6 (15/07):
+
+* New notification LED controls:
+    * Enable fading in/out. Includes ramp timings, detention time, and blink delay.
+        * Any combination of the above are possible. A blink delay of zero will cause a constantly lighting LED.
+        * Comes pre-configured with a "breathing" effect.
+    * Brightness controls low low-light and bright environments.
+    * Ability to change the stock ROM notification colour without additional apps from userspace.
+    The new controls also expose the hardware capabilities of the new Texas Instruments LED controller; [the implementation](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/commit/c83b751b69833c1afc5bc8d470b62df58f28bfa9) is interesting in its own way.
+
+    Note: The fading behaves weirdly when having a blink delay of 3500 > X < 4500, I didn't figure out why. 
+* Fixed a bug where setting policy max freq inside of the A7 frequency "hole" would cause a crash.
+
 ### Perseus alpha5 (11/07):
 
 * A7 core overclocking up to 1500MHz. Configurable only via STweaks or `/sys/devices/system/cpu/cpufreq/iks-cpufreq/CA7_max_freq`.
