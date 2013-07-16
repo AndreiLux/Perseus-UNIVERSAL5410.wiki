@@ -12,7 +12,7 @@
 
 If you are not able to comprehensibly formulate your issue in a detailed way and with a minimum amount of effort and common sense, you are not welcome and you should avoid using the tracker. This is not a support platform for me to respond to your every little problem. 
 
-An issue should contain: Description of the issue; environment and version on which it happens, and if applicable, when it doesn't; and a method of reproducing the problem.
+An issue should contain: Description of the issue; environment and version on which it happens, and if applicable, when it doesn't; and a method of reproducing the problem. If you cannot adhere to these simple guidelines, I'll simply ignore and close your issues.
 * [Please refer to the issue-tracker](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/issues)
 
 ### Donation
