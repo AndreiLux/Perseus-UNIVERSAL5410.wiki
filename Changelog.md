@@ -1,5 +1,15 @@
 # Features / changelist:
 
+### Perseus alpha7 (20/07):
+
+* Added anti-smearing functionality to the screen controls due to popular demand.
+
+    i950X devices have an issue with the AMOLED controller in which, if individial pixels get power-gated for true black, they occur a latency delay when getting powered on again, resulting in a visible smearing effect.
+    * Acts on the black RGB channel filters of the mDNIe engine to elevate pure black to a deep grey. Acts as single control; it acts as a luminosity addend to all greyscale colours in 0.39% steps.
+
+      A value of 3 or 4 should be satisfactory to remove the smearing.
+    * Added a cut-off point under `/sys/class/misc/mdnie/black_increase_point` after which the effect is not applied. I did not expose this in STweaks due to questionable usefulness.
+
 ### Perseus alpha6 (15/07):
 
 * New notification LED controls:
