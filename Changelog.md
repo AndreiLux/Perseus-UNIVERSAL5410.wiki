@@ -1,5 +1,9 @@
 # Features / changelist:
 
+### Perseus alpha7.1 (23/07):
+* Fixed A15 cores not being used with ondemand-sec.
+* Some experimental changes to memory QoS.
+
 ### Perseus alpha7 (20/07):
 
 * Added anti-smearing functionality to the screen controls due to popular demand.
