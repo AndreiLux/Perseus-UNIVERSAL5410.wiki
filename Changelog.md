@@ -1,7 +1,8 @@
 # Features / changelist:
 
 ### Perseus alpha7.2 (26/07):
-* Attempt to remove camera lag (Memory compaction disabled). _Be sure to report further lags in Wanam's thread instead of mine._ /sarcasm
+* Attempt to remove camera lag (Memory compaction disabled). _Be sure to report further lags in Wanam's thread instead of mine._ 
+/sarcasm
 
 ### Perseus alpha7.1 (23/07):
 * Fixed A15 cores not being used with ondemand-sec.
