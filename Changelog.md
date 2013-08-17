@@ -3,7 +3,7 @@
 ### Perseus alpha8 (17/08):
 * Moved to GCC 4.8.
 * Ramdisk revamp (Maintenance and forward planning);
-    * CM compatibility added as a dual-compatibility in the kernel. (Touchscreen still broken).
+    * CM compatibility added as multi-boot capability in the kernel. (Touchscreen still broken).
     * Some redesign in terms of Busybox and new custom binary with bash extensions.
 * exFat is now compiled from source instead of Samsung's modules.
 * Negative toggle added (Thanks to sorg)
