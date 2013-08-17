@@ -1,5 +1,14 @@
 # Features / changelist:
 
+### Perseus alpha8 (17/08):
+* Moved to GCC 4.8.
+* Ramdisk revamp (Maintenance);
+    * CM compatibility added as a dual-compatibility in the kernel. (Touchscreen still broken).
+    * Some redesign in terms of Busybox and new custom binary with bash extensions.
+* exFat is now compiled from source instead of Samsung's modules.
+* Negative toggle added (Thanks to sorg)
+    * Enabled in the screen settings in STweaks. Tap the menu button 4 times to toggle.
+
 ### Perseus alpha7.2 (26/07):
 * Attempt to remove camera lag (Memory compaction disabled). _Be sure to report further lags in Wanam's thread instead of mine._ 
 
