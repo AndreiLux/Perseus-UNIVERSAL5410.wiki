@@ -2,6 +2,7 @@
 
 ### Perseus alpha9 (20/08):
 * Charger controls:
+
     The controls give you access to several charging current limits whom which the charger chip (MAX77803) follows. In general, there are two different types of currents:
     * The input current is the current flowing into the device through the USB port. This is a usual nominal 5V of voltage. This powers the whole of the device.
     * The charging current is the current flowing into the battery from the charger chip. This is of variable voltage depending on the battery's state of charge between 3.4V to 4.3V.
