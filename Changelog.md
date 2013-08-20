@@ -1,5 +1,9 @@
 # Features / changelist:
 
+### Perseus alpha9 (20/08):
+* Charger controls.
+Just check the STweaks tab, I'll write a proper changelog later cause I'm hungry now.
+
 ### Perseus alpha8 (17/08):
 * Moved to GCC 4.8.
 * Ramdisk revamp (Maintenance and forward planning);
