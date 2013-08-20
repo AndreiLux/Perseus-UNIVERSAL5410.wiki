@@ -19,6 +19,8 @@
     * "Miscaenellous power source": Any non-identifiable power source falls into this category.
     * "Wireless Power Consortium charger": For wireless charging stations.
 
+    The charger chip has a built-in protection logic for "unstable power". This downgrades the input current in 100mA steps until a stable signal is achieved. For now, I will not remove this protection (As opposed to the S3 and Note2 charging controls). Be aware of it if your settings don't correspond the live values.
+
 ### Perseus alpha8 (17/08):
 * Moved to GCC 4.8.
 * Ramdisk revamp (Maintenance and forward planning);
