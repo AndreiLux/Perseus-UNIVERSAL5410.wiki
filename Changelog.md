@@ -1,8 +1,22 @@
 # Features / changelist:
 
 ### Perseus alpha9 (20/08):
-* Charger controls.
-Just check the STweaks tab, I'll write a proper changelog later cause I'm hungry now.
+* Charger controls:
+    The controls give you access to several charging current limits whom which the charger chip (MAX77803) follows. In general, there are two different types of currents:
+    * The input current is the current flowing into the device through the USB port. This is a usual nominal 5V of voltage. This powers the whole of the device.
+    * The charging current is the current flowing into the battery from the charger chip. This is of variable voltage depending on the battery's state of charge between 3.4V to 4.3V.
+
+    Because the electric circuit between charger IC and battery is of a lower potential than the the input circuit of the phone, you may set up the charging current higher than the input current if you wish so.
+
+    The phone detects and differentiates between several different charging sources, depending on power source and cable types; you may find out which one the phone detects while having it connected and pressing the "Check power source" button in STweaks. The following sources are controllable:
+
+    * "Mains AC charger": All dedicated chargers plugged into the wall.
+    * "USB Standard Downstream Port": All standard legacy USB ports with data connectivity. Applies to most PCs. Usually limited to 500mA.
+    * "USB Dedicated Charging Port": Special purpose USB ports on modern PCs which deliver up to 1000mA.
+    * "USB Charging Downstream Port": Special purpose USB ports which deliver up to 1500mA.
+    * "USB Accessory Charger Adapter": Special purpose accessories with USB connections which may charge the device.
+    * "Miscaenellous power source": Any non-identifiable power source falls into this category.
+    * "Wireless Power Consortium charger": For wireless charging stations.
 
 ### Perseus alpha8 (17/08):
 * Moved to GCC 4.8.
