@@ -1,4 +1,10 @@
 # Features / changelist:
+### Perseus alpha10pre1 (25/09):
+* STweaks has been replaced by Synapse.
+
+    This is the first public release. I'm not interested in bug reports or things alike, I'm aware of them.
+    
+    NOTE: There is currently no option to avoid setting the configurations on boot, so please be careful regarding boot-loops.
 
 ### Perseus alpha9 (20/08):
 * Charger controls:
