@@ -6,7 +6,7 @@
     
     NOTE: There is currently no option to avoid setting the configurations on boot, so please be careful regarding boot-loops.
 
-* pre2: Fixes Synapse crash for people who don't use SD cards.
+* pre2: Fixes Synapse crash for people who don't use SD cards (ramfs change)
 
 ### Perseus alpha9 (20/08):
 * Charger controls:
