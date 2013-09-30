@@ -1,5 +1,5 @@
 # Features / changelist:
-### Perseus alpha10pre2 (25/09):
+### Perseus alpha10pre4 (30/09):
 * STweaks has been replaced by Synapse.
 
     This is the first public release. I'm not interested in bug reports or things alike, I'm aware of them.
@@ -7,6 +7,7 @@
     **NOTE:** There is currently no option to avoid setting the configurations on boot, so please be careful regarding boot-loops. If you do enter one, ADB into the device in recovery and delete `/data/data/com.af.synapse/*` as a temporary measure.
 
 * pre2: Fixes Synapse crash for people who don't use SD cards (ramfs change)
+* pre4: Fixes mdnie-control switches like edge enhancement. Synapse updates with new functionalities (0.6)
 
 ### Perseus alpha9 (20/08):
 * Charger controls:
