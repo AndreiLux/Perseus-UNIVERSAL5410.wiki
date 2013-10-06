@@ -1,4 +1,15 @@
 # Features / changelist:
+### Perseus alpha11 (06/10):
+* Added multiple Quality of Service boosters to Synapse for configuring.
+    * Touchscreen booster
+    * Touchkey booster
+    * GPU QoS boosters
+
+    The various boosters control minimum CPU, memory, and internal block frequencies for each mechanism.
+* Added unstable power detection switch to the battery settings.
+
+    Complete disabling of unstable power detection. This simply ignores unstable power sources and leaves the input current limit at its set up value. This will fix charging problems people have been reporting, as long as the charging source indeed is able to provide the given currents. Use at the risk of frying your charger/charging port.
+
 ### Perseus alpha10pre4 (30/09):
 * STweaks has been replaced by Synapse.
 
