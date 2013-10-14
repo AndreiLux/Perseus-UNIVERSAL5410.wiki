@@ -18,6 +18,8 @@
 * MHL currents are now exposed:
     There are 4 types of identifiable MHL charge sources, three distinct MHL classes (500, 900, 1500mA), and a USB class. Keep in mind if you have an MHL dongle then the type detection will either show SDP for the older dongles, or MISC for those fancy new ones, but the current limits are still separate from SDP and MISC. Input and charge currents are equal for MHL charging.
 
+* The updated panel drivers fixed the touchscreen problems with AOSP ROMs. This means you can use this now as a universal kernel.
+
 ### Perseus alpha11 (06/10):
 * Added multiple Quality of Service boosters to Synapse for configuring.
     * Touchscreen booster
