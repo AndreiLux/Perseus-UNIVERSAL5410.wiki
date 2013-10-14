@@ -1,5 +1,6 @@
 # Features / changelist:
 ### Perseus alpha12 (14/10):
+* Updated to Linux 3.4.39 for compatibility reasons with the UNIVERSAL5420 trees.
 * Merged some things over from the Exynos 5420 tree;
     * Replaced the hotplug mechanism in IKCS and Ondemand-SEC with a new standalone driver listening to screen on/off notifications.
     * Updated IKCS mechanisms. I suspect this will also fix the "stuck" state on the A15 cluster.
