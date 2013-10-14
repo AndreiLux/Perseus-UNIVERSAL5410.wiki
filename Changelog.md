@@ -1,17 +1,20 @@
 # Features / changelist:
 ### Perseus alpha12 (14/10):
 * Updated to Linux 3.4.39 for compatibility reasons with the UNIVERSAL5420 trees.
+
 * Merged some things over from the Exynos 5420 tree;
     * Replaced the hotplug mechanism in IKCS and Ondemand-SEC with a new standalone driver listening to screen on/off notifications.
     * Updated IKCS mechanisms. I suspect this will also fix the "stuck" state on the A15 cluster.
     * Majorly rewritten AMOLED controller driver.
     * Enabled [Non-cacheable streaming enhancement](http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.ddi0438e/BABIEBIJ.html).
     * More precise GPU utilization calculation.
+
 * I rewrote/exposed proper handling of power supply properties:
     * `current_max` shows the currently applied input current limit as read from hardware.
     * `current_now` shows the currently applied charge current limit as read from hardware.
     * `current_avg` shows the driver set charge current limit.
     I incorporated the readouts into the charge detection button in Synapse.
+
 * MHL currents are now exposed:
     There are 4 types of identifiable MHL charge sources, three distinct MHL classes (500, 900, 1500mA), and a USB class. Keep in mind if you have an MHL dongle then the type detection will either show SDP for the older dongles, or MISC for those fancy new ones, but the current limits are still separate from SDP and MISC. Input and charge currents are equal for MHL charging.
 
