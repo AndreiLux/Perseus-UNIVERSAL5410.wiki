@@ -1,5 +1,5 @@
 # Features / changelist:
-### Perseus alpha12 (14/10):
+### Perseus alpha12.1 (16/10):
 * Updated to Linux 3.4.39 for compatibility reasons with the UNIVERSAL5420 trees.
 
 * Merged some things over from the Exynos 5420 tree;
@@ -19,6 +19,7 @@
     There are 4 types of identifiable MHL charge sources, three distinct MHL classes (500, 900, 1500mA), and a USB class. Keep in mind if you have an MHL dongle then the type detection will either show SDP for the older dongles, or MISC for those fancy new ones, but the current limits are still separate from SDP and MISC. Input and charge currents are equal for MHL charging.
 
 * The updated panel drivers fixed the touchscreen problems with AOSP ROMs. This means you can use this now as a universal kernel.
+* **12.1**: Wifi and MTP fixes for AOSP ROMs.
 
 ### Perseus alpha11 (06/10):
 * Added multiple Quality of Service boosters to Synapse for configuring.
