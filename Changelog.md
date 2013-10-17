@@ -1,5 +1,5 @@
 # Features / changelist:
-### Perseus alpha12.1 (16/10):
+### Perseus alpha12.2 (17/10):
 * Updated to Linux 3.4.39 for compatibility reasons with the UNIVERSAL5420 trees.
 
 * Merged some things over from the Exynos 5420 tree;
@@ -20,6 +20,7 @@
 
 * The updated panel drivers fixed the touchscreen problems with AOSP ROMs. This means you can use this now as a universal kernel.
 * **12.1**: Wifi and MTP fixes for AOSP ROMs.
+* **12.2**: Fixed not booting problem and touch-screen on first boot power-on for AOSP ROMs.
 
 ### Perseus alpha11 (06/10):
 * Added multiple Quality of Service boosters to Synapse for configuring.
