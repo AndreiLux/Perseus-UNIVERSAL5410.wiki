@@ -4,6 +4,7 @@
 This is a release for 4.3 onwards. 4.2.x is no longer supported, please refer to 12.2 for the last working version for 4.2.
 
 This includes a partial merge with Samsung's sources, which include:
+* Updated GPU drivers.
 * Updated Wifi drivers include new packet filter rules for less network spam.
 * Updates sensorhub firmwares.
 * Updates modem drivers.
