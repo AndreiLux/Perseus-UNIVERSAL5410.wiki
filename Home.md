@@ -1,7 +1,7 @@
 ### Change-log:
 * [Change-log](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/wiki/Changelog)
 
-### Downloads - Perseus alpha14(07/11):
+### Downloads - Perseus alpha14 (07/11):
 .tar for Odin: [Download](https://www.dropbox.com/s/1tdj95xjxd1d0bf/Perseus-alpha14-i9500.tar)
 
 .zip for Recovery: [Download](https://www.dropbox.com/s/hjaouw690wg491i/Perseus-alpha14-i9500-CWM.zip)
