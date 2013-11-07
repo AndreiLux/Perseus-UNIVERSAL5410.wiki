@@ -1,4 +1,26 @@
 # Features / changelist:
+
+### Perseus alpha14 (07/11):
+This is a release for 4.3 onwards. 4.2.x is no longer supported, please refer to 12.2 for the last working version for 4.2.
+
+This includes a partial merge with Samsung's sources, which include:
+* Updated Wifi drivers include new packet filter rules for less network spam.
+* Updates sensorhub firmwares.
+* Updates modem drivers.
+* Better audio decoding on the SRP and block bypass for high quality audio, better frequency handling on the hardware level.
+* Batter impedance-dependant volume normalization (Headphones).
+* Small updates for all IP accelerator and function block drivers.
+* Better memory management; Migration and compaction are now enabled. The new LMK has a new mechanism for immediately freeing up memory for the ISP for faster camera start-up times.
+* Various other miscellaneous fixes.
+
+* **The kernel runs with SELinux disabled.** It does not contain any of the TIMA related patches. On Samsung ROMs, it will automatically disable the relevant build.prop entries for correct runtime.
+
+    * The kernel will remove the main KNOX related APKs from the ROM by itself.
+
+    * The kernel auto-roots Samsung ROMs.
+
+* AOSP 4.3 is supported.
+
 ### Perseus alpha12.2 (17/10):
 * Updated to Linux 3.4.39 for compatibility reasons with the UNIVERSAL5420 trees.
 
