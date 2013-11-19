@@ -21,6 +21,8 @@ If you cannot adhere to these simple guidelines, I'll simply ignore and close/de
 
 I use donations exclusively for financing the devices for developing. Right now, it's enough to get a new device per year. If you want to support the work in the future, consider a token : 
 
+### **Galaxy S5 piggybank: $100 / ~$700**
+
 [![Donate](https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=X477N5NEHTRC2&lc=LU&item_name=AndreiLux%20Perseus%20kernel%20development&item_number=Github2&currency_code=USD&bn=PP%2dDonationsBF%3abtn_donateCC_LG%2egif%3aNonHostedGuest) [USD]
 
 [![Donate](https://www.paypal.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=X477N5NEHTRC2&lc=LU&item_name=AndreiLux%20Perseus%20kernel%20development&item_number=github&currency_code=EUR&bn=PP%2dDonationsBF%3abtn_donate_LG%2egif%3aNonHosted) [EUR]
