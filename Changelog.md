@@ -1,5 +1,12 @@
 # Features / changelist:
 
+### Perseus alpha15 (03/12):
+
+* Updated ZRam to a faster implementation.
+* Updated CPU scaling logic for ondemand-sec.
+* Doubled the SD card MMC controller's memory bandwidth from 40mB/s to 80mB/s and enabled DDR50 and SDR104 UHS card modes.
+* Fixed Synapse not installing itself.
+
 ### Perseus alpha14 (07/11):
 This is a release for 4.3 onwards. 4.2.x is no longer supported, please refer to 12.2 for the last working version for 4.2.
 
