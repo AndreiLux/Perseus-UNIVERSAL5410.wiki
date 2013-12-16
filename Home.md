@@ -1,4 +1,10 @@
+
+### Notice: 
+
+(Un)fortunately XDA moderators finally managed to suspend my account for 2 weeks. This means I won't be replying to any questions there. Use the issue tracker.
+
 ### Change-log:
+
 * [Change-log](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/wiki/Changelog)
 
 ### Downloads - Perseus alpha15.2 (04/12):
