@@ -1,7 +1,8 @@
-
 ### Notice: 
 
 (Un)fortunately XDA moderators finally managed to suspend my account for 2 weeks. This means I won't be replying to any questions there. Use the issue tracker.
+
+Edit: Feel free to report Rixsta for moderation rights abuse for closing the thread.
 
 ### Change-log:
 
