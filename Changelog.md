@@ -1,5 +1,9 @@
 # Features / changelist:
 
+### Perseus alpha16 (13/02):
+
+* Updated support for AOSP 4.4.
+
 ### Perseus alpha15.2 (04/12):
 
 * Updated ZRam to a faster implementation.
