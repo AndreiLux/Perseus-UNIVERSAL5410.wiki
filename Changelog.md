@@ -3,6 +3,7 @@
 ### Perseus alpha16 (13/02):
 
 * Updated support for AOSP 4.4.
+* 16.1: I messed up the 16 download links, it was actually the 15.2 package. Fixed.
 
 ### Perseus alpha15.2 (04/12):
 
