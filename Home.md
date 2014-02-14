@@ -2,10 +2,10 @@
 
 * [Change-log](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/wiki/Changelog)
 
-### Downloads - Perseus alpha16 (13/02):
-.tar for Odin: [Download](https://www.dropbox.com/s/rx6gocow3ysswh1/Perseus-alpha16-i9500.tar)
+### Downloads - Perseus alpha16.1 (14/02):
+.tar for Odin: [Download](https://www.dropbox.com/s/3sfd6jzb6qew7zr/Perseus-alpha16.1-i9500.tar)
 
-.zip for Recovery: [Download](https://www.dropbox.com/s/i3p2ed2th7j593i/Perseus-alpha16-i9500-CWM.zip)
+.zip for Recovery: [Download](https://www.dropbox.com/s/9n0bgo6s83aw99y/Perseus-alpha16.1-i9500-CWM.zip)
 
 [Older kernel versions in case of regressions to be found here.](https://www.dropbox.com/sh/l9iwbpelw3fz1d6/lwwcWk8UHO)
 
