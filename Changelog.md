@@ -1,5 +1,29 @@
 # Features / changelist:
 
+### Perseus alpha17 (19/02):
+
+**DO NOT USE THIS VERSION IF STABILITY IS A CONCERN!**
+
+I got around having another look in the auxiliary voltage controls for the internal, memory interface and memory IO voltage planes; this is an experimental version having some non-insignificant changes.
+
+The stock voltage driver on the 5410 has a weird design as the INT and MIF voltages are interdependent on each other. One cannot be too high or too low in relation to the other. The internal logic prevents a too high skewing of the voltage differences between the two. As to why this is is unknown to me. A hypothesis is maybe that because the 5410's clock plane on which the memory controllers and 2D accelerator reside in, is broken, that it needs some special voltage treatment.
+
+The default driver has four different voltage tables for the internal voltage depending on the memory frequency, with a total of 44 internal voltage sets. Since is too much for reasonable tuning, I decoupled the two voltages planes again (As on the 4412 and 5420).
+
+However this may bring:
+* Instabilities due to the removal of this voltage sanitation.
+* Instabilities due to the removal of the thermal compensation mechanisms in regards to MIF and INT.
+* Increased power consumption due higher than default voltages in the settings I configured the single INT voltage plane to operate now in.
+
+The advantages are of course that you now have complete voltage control of the chip. Depending on the stability of the new DVFS scaling, I may tweak it in the future, such as maybe lowering the default voltage table to one with lower voltages.
+
+And for those who missed what INT/MIF/MEMIO is:
+* INT (Internal) voltage is the voltage supplied to the internal auxiliary IP blocks, such as the hardware video decoders, the scaling blocks, the image signal processors, the display controllers, and the MMC controllers.
+* MIF (Memory interface) voltage is the voltage supplied to the memory controller.
+* MEMIO (Memory I/O) voltage is the voltage supplied to the memory chip's IO interface. Also known as VDDQ. Voltage is tied to the memory controller's speed.
+
+You can find the download link yourselves.
+
 ### Perseus alpha16 (13/02):
 
 * Updated support for AOSP 4.4.
