@@ -1,5 +1,12 @@
 # Features / changelist:
 
+### Perseus alpha18-preview (27/02):
+
+* Samsung 4.4 support
+* Some things won't work. Didn't have time for to look more into it (auto-rooting is broken).
+* Probably won't get finalized till Saturday.
+* You know where to find it.
+
 ### Perseus alpha17 (19/02):
 
 **DO NOT USE THIS VERSION IF STABILITY IS A CONCERN!**
