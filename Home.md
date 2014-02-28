@@ -2,6 +2,12 @@
 
 * [Change-log](https://github.com/AndreiLux/Perseus-UNIVERSAL5410/wiki/Changelog)
 
+
+### Downloads - Perseus alpha18preview2 (28/02):
+.tar for Odin: [Download](https://www.dropbox.com/s/3tsfx0ij36dov7j/Perseus-alpha18-i9500-preview2.tar)
+
+.zip for Recovery: [Download](https://www.dropbox.com/s/g0zpkpvkmew0tm3/Perseus-alpha18-i9500-preview2-CWM.zip)
+
 ### Downloads - Perseus alpha16.1 (14/02):
 .tar for Odin: [Download](https://www.dropbox.com/s/3sfd6jzb6qew7zr/Perseus-alpha16.1-i9500.tar)
 
