@@ -1,11 +1,9 @@
 # Features / changelist:
 
-### Perseus alpha18-preview2 (28/02):
+### Perseus alpha18 (02/03):
 
 * Samsung 4.4 support.
 * Auto-root, auto-deKnox, etc.
-* Touchbooster controls won't work.
-* This still contains the alpha17 changes. If you have instabilities, wait till Sunday.
 
 ### Perseus alpha17 (19/02):
 
