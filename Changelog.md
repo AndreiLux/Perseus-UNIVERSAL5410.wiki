@@ -1,5 +1,9 @@
 # Features / changelist:
 
+### Perseus alpha19 (25/04):
+
+* This reverts the INT and MEMIO, and decoupling logic of version 17.
+
 ### Perseus alpha18 (02/03):
 
 * Samsung 4.4 support.
