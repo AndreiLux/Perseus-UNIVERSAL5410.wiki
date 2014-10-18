@@ -2,7 +2,7 @@
 
 ### Re-calibration (18/10):
 
-I've recently got into possession of my own iPro2 photospectrometer so I revisited the calibration on my S4. To my surprise it was quite off from what Ryan had calibrated 1.5 years ago. Here's the results for the below calibration: [url]http://imgur.com/a/wdDnX#0[/url]
+I've recently got into possession of my own iPro2 photospectrometer so I revisited the calibration on my S4. To my surprise it was quite off from what Ryan had calibrated 1.5 years ago. Here's the results for the below calibration: http://imgur.com/a/wdDnX#0
 
 For anybody interested/caring about colour accuracy, this would be new values you can setup in Synapse:
 
