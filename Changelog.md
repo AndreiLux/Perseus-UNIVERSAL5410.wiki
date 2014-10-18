@@ -6,21 +6,21 @@ I've recently got into possession of my own iPro2 photospectrometer so I revisit
 
 For anybody interested/caring about colour accuracy, this would be new values you can setup in Synapse:
 
-````Chroma weight: 9
-Red gain:    20
-Green gain:  11
-Blue gain:   15
-Yellow gain: 19
-Cyan gain:   10
-Magenta gain: 9
+    Chroma weight: 9
+    Red gain:    20
+    Green gain:  11
+    Blue gain:   15
+    Yellow gain: 19
+    Cyan gain:   10
+    Magenta gain: 9
 
-Red:     #FF131A
-Green:   #55FF00
-Blue:    #1A1EFF
-Yellow:  #FFEF08
-Cyan:    #2AF0FF
-Magenta: #EE00FF
-White:   #FFF1F7````
+    Red:     #FF131A
+    Green:   #55FF00
+    Blue:    #1A1EFF
+    Yellow:  #FFEF08
+    Cyan:    #2AF0FF
+    Magenta: #EE00FF
+    White:   #FFF1F7
 
 ### Perseus alpha19 (25/04):
 
