@@ -1,5 +1,27 @@
 # Features / changelist:
 
+### Re-calibration (18/10):
+
+I've recently got into possession of my own iPro2 photospectrometer so I revisited the calibration on my S4. To my surprise it was quite off from what Ryan had calibrated 1.5 years ago. Here's the results for the below calibration: [url]http://imgur.com/a/wdDnX#0[/url]
+
+For anybody interested/caring about colour accuracy, this would be new values you can setup in Synapse:
+
+```Chroma weight: 9
+Red gain:    20
+Green gain:  11
+Blue gain:   15
+Yellow gain: 19
+Cyan gain:   10
+Magenta gain: 9
+
+Red:     #FF131A
+Green:   #55FF00
+Blue:    #1A1EFF
+Yellow:  #FFEF08
+Cyan:    #2AF0FF
+Magenta: #EE00FF
+White:   #FFF1F7```
+
 ### Perseus alpha19 (25/04):
 
 * This reverts the INT and MEMIO, and decoupling logic of version 17.
