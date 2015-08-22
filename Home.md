@@ -9,8 +9,6 @@
 Downloads here:
 https://github.com/AndreiLux/Perseus-UNIVERSAL5410/releases
 
-[Older kernel versions in case of regressions to be found here.](https://www.dropbox.com/sh/l9iwbpelw3fz1d6/lwwcWk8UHO)
-
 ### Issues and solutions:
 
 If you are not able to comprehensibly formulate your issue in a detailed way and with a minimum amount of effort and common sense, you are not welcome and you should avoid using the tracker. This is not a support platform for me to respond to your every little problem. 
